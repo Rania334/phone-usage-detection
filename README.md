@@ -40,3 +40,7 @@ at 640 px and 10 of 10 at 1280 px**, for about 3 times the detection time per fr
 ## Tests
 
 `python -m pytest` runs without model weights or video.
+
+---
+
+More of my work: [rania334.github.io/portfolio](https://rania334.github.io/portfolio/)
